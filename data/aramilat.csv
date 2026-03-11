@@ -1,0 +1,31 @@
+id,nom,prenom,date_naissance,cin,date_deces_mari,nom_mari,prenom_mari,adresse,telephone,notes
+bb86f3f9-8e8c-45c8-9894-75b360661e0f,El Amrani,Fatiha,1972-01-20,Y369587,2020-07-10,Tazi,Abdelkader,"Témara, Hay Nahda",0678216060,Mari décédé dans un accident de travail.
+58be941b-ec75-475b-b7dc-924e6ebcc79f,Zouaoui,Aisha,1971-11-08,J102562,2018-02-04,Bouchaib,Tariq,"Oujda, Lazaret",0648064683,
+83a14e9e-786a-4b4f-b45c-76d75689ab4f,Hajji,Khadija,1956-12-04,W476462,2010-03-13,Tazi,Karim,"Fès, Batha",0639407976,"Situation stable, aucune remarque particulière."
+76a0b724-2d60-4418-92e9-c215c9521dc8,Ouali,Hafida,1957-11-10,Z120671,2017-10-02,Kettani,Brahim,"Rabat, Hay Riad",0650197116,Famille relocalisée depuis 2022.
+3a9bd35d-0459-4833-8100-b046c9fe7b7c,Benali,Rajae,1971-12-15,C944571,2018-11-06,Khalfi,Rachid,"Témara, Hay Nahda",0697332361,Mari décédé dans un accident de travail.
+ec74c32a-35c8-463f-8871-6e81549da0b8,Fathi,Houda,1984-02-13,L757423,2018-01-21,El Amrani,Hamid,"Oujda, Lazaret",0669104284,
+7712d47a-265f-4058-b695-a753e656a396,Lahlou,Khadija,1968-07-02,T992412,2018-08-15,El Amrani,Tariq,"Kenitra, Maamoura",0613327204,Bénéficiaire d'aides alimentaires mensuelles.
+98a38a5e-0152-4560-a5ba-69a08547c44f,Alami,Hafida,1976-04-11,K406768,2019-11-01,Berrada,Ahmed,"Agadir, Talborjt",0643422215,Famille relocalisée depuis 2022.
+b15f60c5-627b-4007-9cdc-eb336919544c,El Amrani,Khadija,1975-09-24,H866829,2019-04-05,Mansouri,Khalid,"Témara, Hay Nahda",0683781895,Suivi médical régulier requis.
+3cb7849e-a35d-4cdd-a8eb-92efa8c3bb29,Lahlou,Naima,1959-08-03,M221118,2011-03-18,Benali,Khalid,"Rabat, Hay Riad",0671988592,"Situation stable, aucune remarque particulière."
+bd396b54-f4ce-4747-be22-6bf83d6fc768,Lahlou,Zohra,1960-02-04,I232405,2013-01-10,Khalfi,Tariq,"Meknès, Hamria",0625910080,"Situation stable, aucune remarque particulière."
+a39ea20f-d8c2-4fb4-a722-51732a34a44c,Moussaoui,Houda,1984-07-05,C683142,2017-05-15,Hajji,Youssef,"Fès, Batha",0682998005,"Situation stable, aucune remarque particulière."
+a5b1ccbd-c6d0-4ffe-bc63-484d5f682928,Khalfi,Imane,1977-08-14,S495752,2015-08-15,Alami,Abdellah,"Marrakech, Guéliz",0689276443,"Enfants scolarisés, bons résultats."
+a00fc4b4-7eb1-482b-86c1-a8ccefb540a5,Ouali,Nadia,1985-10-20,A431663,2018-11-23,Mansouri,Youssef,"Meknès, Hamria",0650361226,
+456561a1-3fe3-49f0-bf2f-25488df41ecd,Berrada,Nadia,1967-04-03,N183367,2022-09-23,Benali,Omar,"Rabat, Hay Riad",0677521781,"Situation stable, aucune remarque particulière."
+d230def5-3893-4666-866f-89575087d13e,Tahiri,Widad,1977-11-21,M620744,2013-09-28,Fathi,Brahim,"Meknès, Hamria",0669248486,Problème de logement signalé.
+da2554fb-7611-47cf-bac6-6a0f2577ec2a,Benali,Imane,1982-03-17,W851148,2023-11-22,Cherkaoui,Samir,"Rabat, Hay Riad",0695069101,
+f3776af3-b36b-471b-a448-b45aefabd334,Zouaoui,Rajae,1968-08-07,R637530,2010-03-05,Zouaoui,Rachid,"Agadir, Talborjt",0655648070,"Enfants scolarisés, bons résultats."
+37d86184-c863-471d-9916-58e76a076a9b,Mansouri,Soumia,1965-08-27,W560258,2014-11-23,Kettani,Khalid,"Témara, Hay Nahda",0691432880,
+2c582e70-fff4-4f84-bb83-017d0123330a,Hajji,Khadija,1979-05-23,K498447,2017-08-07,Tazi,Ahmed,"Kenitra, Maamoura",0655412062,Suivi médical régulier requis.
+18e76bd3-486d-451e-973f-ed5dfa2dc1f2,Idrissi,Khadija,1965-01-20,E477184,2012-10-15,Cherkaoui,Ahmed,"Meknès, Hamria",0628132566,"Cas social prioritaire, famille nombreuse."
+6456be04-9b95-4546-abc9-3b045e459a45,Alami,Naima,1975-10-02,T788721,2020-03-03,Fathi,Tariq,"Rabat, Hay Riad",0657235712,"Situation stable, aucune remarque particulière."
+caf1ae0c-a46f-4b35-8032-bc41a8ced2fb,Bouchaib,Imane,1967-07-24,Z965912,2022-05-02,Zouaoui,Ahmed,"Fès, Batha",0615713328,
+25c2609d-8854-4792-b290-295d5dad607c,Ouali,Fatima,1965-01-28,S445517,2021-07-10,Khalfi,Mehdi,"Marrakech, Guéliz",0697939597,Problème de logement signalé.
+a83d132c-c4b0-4100-908b-a8f7bfae1028,Lahlou,Khadija,1957-04-01,G619282,2021-01-23,Cherkaoui,Ahmed,"Témara, Hay Nahda",0611417266,Bénéficiaire d'aides alimentaires mensuelles.
+1d15b949-e89e-428d-8910-2400a3f0b988,Benali,Imane,1956-02-16,E937494,2014-08-23,Zouaoui,Hamid,"Meknès, Hamria",0643352002,Bénéficiaire d'aides alimentaires mensuelles.
+e3d28ffd-41c4-43b6-b2e3-800f6f31597d,Rachidi,Soumia,1959-07-23,Y114786,2015-01-26,Ouali,Nabil,"Agadir, Talborjt",0658493763,Mari décédé dans un accident de travail.
+765836bd-f4bb-4ed4-b68b-7b50381a4b25,Benali,Hafida,1972-04-20,K609688,2017-04-09,Moussaoui,Rachid,"Tanger, Malabata",0644462550,Suivi médical régulier requis.
+a49814f1-e1a8-4d18-89cc-5d5590c91082,Mansouri,Fatima,1976-11-18,S329565,2014-02-16,Tahiri,Amine,"Kenitra, Maamoura",0690472524,"Cas social prioritaire, famille nombreuse."
+c778ccfd-bd59-4710-8b27-7621663f7056,Cherkaoui,Houda,1970-04-12,L460889,2018-02-10,Tahiri,Hamid,"Salé, Tabriquet",0636224705,Problème de logement signalé.
